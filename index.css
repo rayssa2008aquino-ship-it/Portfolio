@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #6a5acd;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #dcdcff;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+#inicio {
+    text-align: center;
+    padding: 60px 0;
+}
+
+#inicio h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#inicio p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#inicio a {
+    background: #6a5acd;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#inicio a:hover {
+    background: #5a4abc;
+}
+
+
+#projetos h2 {
+    margin-bottom: 20px;
+}
+
+.topo-imagem {
+        width: 150px;             
+        height: auto;             
+        border-radius: 50%;        
+        display: block;            
+        margin-left: 0;            
+        margin-right: auto;   
+    }
+    
+    .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+       
+    }
+
+    
